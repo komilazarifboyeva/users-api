@@ -1,0 +1,24 @@
+body{
+    text-align: center;
+    background-color: gray;
+    color: white;
+}
+div input{
+    width: 250px;
+    font-size: 20px;
+    border-radius: 8px;
+    padding: 8px;
+    border: none;
+}
+ul{
+    list-style: none;
+}
+li{
+    padding: 10px;
+    width: 95%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    border: 2px solid white;
+    font-size: 20px;
+    
+}
