@@ -1,9 +1,9 @@
-import { useState,useEffect } from "react";
+import { useState,useEffect } from "react"
 import './Users.css'
 
 function Users(){
-    const[users,setUsers] = useState([]);
-    const[search,setSearch] = useState("");
+    const[users,setUsers] = useState([])
+    const[search,setSearch] = useState("")
 
     useEffect(()=>{
         fetch("https://jsonplaceholder.typicode.com/users")
@@ -33,4 +33,4 @@ function Users(){
     )
 
 }
-export default Users;
+export default Users
